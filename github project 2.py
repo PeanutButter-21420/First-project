@@ -262,6 +262,7 @@ while True:
         breaker=True
 
 print('\nYour final score is:', score, '/ 10')
+print('\nWell done!')
 
 
 
