@@ -1,4 +1,4 @@
-print('This is my very tuff quiz ( ◡̀_◡́)ᕤ')
+print('This is my very cool quiz ( ◡̀_◡́)ᕤ')
 breaker=False
 score=0
 q_=3
